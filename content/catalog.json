@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "natural",
+      "name": "自然科学"
+    },
+    {
+      "id": "social",
+      "name": "社会科学"
+    },
+    {
+      "id": "humanities",
+      "name": "人文科学"
+    }
+  ],
+  "fields": [
+    {
+      "id": "sample-physics",
+      "categoryId": "natural",
+      "name": "物理学（サンプル）",
+      "overview": "（サンプル）物理学は、身のまわりから宇宙までの自然の現象を、観察と実験にもとづいて法則として表す学問です。開発用のサンプルの分野です。"
+    },
+    {
+      "id": "sample-economics",
+      "categoryId": "social",
+      "name": "経済学（サンプル）",
+      "overview": "（サンプル）経済学は、限られた資源を人々や社会がどのように使い、分け合っているかを調べる学問です。開発用のサンプルの分野です。"
+    },
+    {
+      "id": "sample-history",
+      "categoryId": "humanities",
+      "name": "歴史学（サンプル）",
+      "overview": "（サンプル）歴史学は、史料をもとに過去の出来事や人々の営みを明らかにし、その意味を考える学問です。開発用のサンプルの分野です。"
+    }
+  ],
+  "courses": [
+    {
+      "id": "sample-mechanics",
+      "fieldId": "sample-physics",
+      "title": "力学入門（サンプル）",
+      "overview": "（サンプル）物体の運動を位置・速度・加速度で表すところから始め、力と運動の法則、エネルギー、運動量までを学ぶコースです。開発用のサンプルで、実際の内容はユニット1だけです。",
+      "fieldTags": [
+        "数理モデル",
+        "グラフの読み取り",
+        "計算",
+        "自然現象"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "sample-microeconomics",
+      "fieldId": "sample-economics",
+      "title": "ミクロ経済学入門（サンプル）",
+      "overview": "（サンプル）家計や企業がどのように選択し、市場で価格がどのように決まるかを、需要と供給のモデルを使って学ぶコースです。開発用のサンプルで、内容はダミーです。",
+      "fieldTags": [
+        "数理モデル",
+        "グラフの読み取り",
+        "意思決定",
+        "社会の仕組み"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "sample-japanese-history",
+      "fieldId": "sample-history",
+      "title": "日本史入門（サンプル）",
+      "overview": "（サンプル）原始・古代から現代までの日本の歩みを、時代ごとの政治・社会・文化の特徴と史料の読み取り方とともに学ぶコースです。開発用のサンプルで、内容はダミーです。",
+      "fieldTags": [
+        "史料の読解",
+        "時代の流れ",
+        "文化と思想"
+      ],
+      "status": "reviewed"
+    }
+  ]
+}
