@@ -8,7 +8,6 @@
 
 | ファイル | 使っている場所 | 写真 | 撮影者 |
 | --- | --- | --- | --- |
-| `home-hero.jpg` | ホームの上の写真 | [MacBook Pro near white open book](https://unsplash.com/photos/macbook-pro-near-white-open-book-FHnnjk1Yj7Y) | Nick Morrison |
 | `category-natural.jpg` | 系統「自然科学」のカード、ロードマップ、推薦 | [white and black microscope on white surface](https://unsplash.com/photos/white-and-black-microscope-on-white-surface-JdtUKqGdqw8) | Pawel Czerwinski |
 | `category-social.jpg` | 系統「社会科学」のカード、ロードマップ、推薦 | [white and brown city buildings during daytime](https://unsplash.com/photos/white-and-brown-city-buildings-during-daytime-Nyvq2juw4_o) | Pedro Lastra |
 | `category-humanities.jpg` | 系統「人文科学」のカード、ロードマップ、推薦 | [books on brown wooden shelf](https://unsplash.com/photos/books-on-brown-wooden-shelf-2JIvboGLeho) | Susan Q Yin |
